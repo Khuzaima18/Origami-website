@@ -39,7 +39,7 @@ Origami is a frontend website designed to help users explore the art of paper fo
 
 ## Project Type
 
-Frontend Web Development Project
+Group Project – Frontend Web Development Project
 
 ## Screenshots
 <img width="624" height="385" alt="image" src="https://github.com/user-attachments/assets/6ccc5605-f551-4cec-bc0b-4e38623910bf" />
